@@ -30,7 +30,11 @@
   "options": {
     "step": {
       "init": {
-        "title": "丰巢设置"
+        "title": "丰巢设置",
+        "menu_options": {
+          "notifications": "通知设置",
+          "relogin": "重新登录"
+        }
       },
       "notifications": {
         "title": "新快递通知",
@@ -56,10 +60,6 @@
           "verify_code": "验证码"
         }
       }
-    },
-    "menu_options": {
-      "notifications": "通知设置",
-      "relogin": "重新登录"
     },
     "error": {
       "cannot_send": "发送验证码失败（手机号未注册、频率限制或网络问题）",

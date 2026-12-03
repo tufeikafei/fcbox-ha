@@ -30,7 +30,11 @@
   "options": {
     "step": {
       "init": {
-        "title": "FCbox settings"
+        "title": "FCbox settings",
+        "menu_options": {
+          "notifications": "Notification settings",
+          "relogin": "Re-login"
+        }
       },
       "notifications": {
         "title": "New parcel notifications",
@@ -56,10 +60,6 @@
           "verify_code": "验证码"
         }
       }
-    },
-    "menu_options": {
-      "notifications": "Notifications",
-      "relogin": "Re-login"
     },
     "error": {
       "cannot_send": "发送验证码失败（手机号未注册、频率限制或网络问题）",
